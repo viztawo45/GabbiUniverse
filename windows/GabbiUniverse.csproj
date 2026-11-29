@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>Assets\Gabbi.ico</ApplicationIcon>
+    <DefaultItemExcludes>$(DefaultItemExcludes);dist\**;.dotnet\**</DefaultItemExcludes>
+    <AssemblyName>GabbiUniverse</AssemblyName>
+    <RootNamespace>GabbiUniverse</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Gabbi.ico" />
+    <None Update="README.md" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Assets\*.wav;Assets\*.jpg;Assets\worlds.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\Face gallery\Crops\*.jpg" Link="Assets\Crew\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
+
+
+

@@ -1,0 +1,16 @@
+﻿[
+  { "name": "Sun", "kind": "Our star", "fact": "Our star gives us light and warmth.", "colors": ["#AB3417", "#F18027", "#FFD575"], "surface": "Sun", "size": 1.16 },
+  { "name": "Mercury", "kind": "Rocky planet", "fact": "The smallest planet.", "colors": ["#514647", "#95857E", "#C4B4A5"], "surface": "Rock", "size": 0.88 },
+  { "name": "Venus", "kind": "Rocky planet", "fact": "The hottest planet.", "colors": ["#99552D", "#D8A659", "#FFE5A2"], "surface": "Bands", "size": 1.02 },
+  { "name": "Earth", "kind": "Rocky planet", "fact": "Our home, with big blue oceans.", "colors": ["#103986", "#257CC8", "#6BA451"], "surface": "Earth", "size": 1.04 },
+  { "name": "Mars", "kind": "Rocky planet", "fact": "The red planet.", "colors": ["#632D26", "#BF5736", "#EFA46C"], "surface": "Rock", "size": 0.96 },
+  { "name": "Jupiter", "kind": "Gas giant", "fact": "The biggest planet, with a great big storm.", "colors": ["#8F533A", "#D39A71", "#F9DEC4"], "surface": "Jupiter", "size": 1.19 },
+  { "name": "Saturn", "kind": "Gas giant", "fact": "Its beautiful rings are made mostly of ice.", "colors": ["#9A734B", "#DCC08B", "#F9E6BB"], "surface": "Bands", "size": 1.02, "rings": 1 },
+  { "name": "Uranus", "kind": "Ice giant", "fact": "The planet that spins on its side.", "colors": ["#4A8E9C", "#88CED1", "#C5ECE8"], "surface": "Bands", "size": 1.05, "rings": 2 },
+  { "name": "Neptune", "kind": "Ice giant", "fact": "The farthest planet from the Sun.", "colors": ["#123784", "#3C77BE", "#A6D1F3"], "surface": "Bands", "size": 1.05 },
+  { "name": "Pluto", "kind": "Dwarf planet", "fact": "An icy little world with a heart-shaped patch.", "colors": ["#624449", "#B79079", "#EED4B9"], "surface": "Pluto", "size": 0.90 },
+  { "name": "Haumea", "kind": "Dwarf planet", "fact": "An icy world shaped a bit like an egg.", "colors": ["#67798B", "#A9BEC4", "#EEF3F1"], "surface": "Rock", "size": 0.86, "shape": 0.73, "rings": 2 },
+  { "name": "Eris", "kind": "Dwarf planet", "fact": "An icy little world far from the Sun.", "colors": ["#68778E", "#ACB6C5", "#F3EAEC"], "surface": "Rock", "size": 0.87 },
+  { "name": "Ceres", "kind": "Dwarf planet", "fact": "A little world in the asteroid belt.", "colors": ["#4C484F", "#8A8792", "#CCC7CF"], "surface": "Rock", "size": 0.83 },
+  { "name": "Makemake", "kind": "Dwarf planet", "fact": "A little reddish world covered in ice.", "colors": ["#734149", "#B47062", "#E8B79C"], "surface": "Rock", "size": 0.87 }
+]
